@@ -1,0 +1,4 @@
+# --- Domain List ---
+# Forces all non-CN *.apple.com services (Podcasts, App Store, iTunes) via Proxy
+# Placed above China_Direct so geosite:cn (apple-cn) cannot route them Direct
+domain:apple.com
