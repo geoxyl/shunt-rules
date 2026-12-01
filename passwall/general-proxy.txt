@@ -1,0 +1,3 @@
+# --- Domain List ---
+geosite:geolocation-!cn
+geosite:tld-!cn
