@@ -1,0 +1,5 @@
+# --- Domain List ---
+geosite:cn
+
+# --- IP List ---
+geoip:cn
