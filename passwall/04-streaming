@@ -1,0 +1,17 @@
+# --- Domain List ---
+# Verified core geosite tags
+geosite:netflix
+geosite:disney
+geosite:hulu
+geosite:hbo
+geosite:primevideo
+
+# Explicit domains (avoids geosite.dat tag-name mismatches)
+# Peacock
+domain:peacocktv.com
+domain:nbcuni.com
+
+# Paramount+
+domain:paramountplus.com
+domain:pplusstatic.com
+domain:cbsivideo.com
