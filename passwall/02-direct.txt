@@ -1,6 +1,11 @@
 # --- Domain List ---
+# Apple System Local Endpoints & APNs Push Notifications
 full:gs-loc-cn.apple.com
 full:captive.apple.com
+domain:push.apple.com
+domain:push-apple.com.akadns.net
+
+# Plex Media Server
 domain:plex.direct
 domain:plex.tv
 domain:plex.bz
