@@ -1,7 +1,10 @@
 # --- Domain List ---
-# Apple News & Region Check
+# Apple News Region & Location Services Defaults Check
 domain:apple.news
 full:gspe1-ssl.ls.apple.com
+full:gspe21-ssl.ls.apple.com
+full:gspe35-ssl.ls.apple.com
+full:configuration.ls.apple.com
 full:apple.comscoreresearch.com
 
 # Core News Endpoints
@@ -15,6 +18,8 @@ full:news-sports-events.apple.com
 full:news-app-events.apple.com
 full:newsletter-edge.apple.com
 full:news-record-edge.apple.com
+full:news.iadsdk.apple.com
+domain:news.apple-dns.net
 
 # Feed & CloudKit Content
 full:gateway.icloud.com
@@ -22,7 +27,17 @@ full:cvws.icloud-content.com
 full:api.apple-cloudkit.com
 full:configuration.apple.com
 
-# Apple Intelligence & Strict Geo-IP AI Services
+# Apple Intelligence & US AI Services
 geosite:apple-intelligence
 geosite:category-ai-!cn
 geosite:google-gemini
+
+# Meta (Facebook, Instagram, Threads)
+geosite:facebook
+domain:instagram.com
+domain:cdninstagram.com
+domain:threads.net
+domain:meta.com
+
+# --- IP List ---
+geoip:facebook
