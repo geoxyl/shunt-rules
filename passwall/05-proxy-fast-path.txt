@@ -1,0 +1,62 @@
+# --- Domain List ---
+# Apple & iCloud Global Override (keeps *.apple.com & *.icloud.com out of geosite:cn)
+domain:apple.com
+domain:icloud.com
+domain:icloud-content.com
+
+# Dual-Market Override
+domain:kimi.ai
+
+# Google & YouTube (prevents google-cn entries in geosite:cn from routing Direct)
+domain:google.com
+domain:googleapis.com
+domain:gstatic.com
+domain:googleusercontent.com
+domain:gmail.com
+domain:ggpht.com
+domain:youtube.com
+domain:googlevideo.com
+domain:ytimg.com
+domain:youtu.be
+
+# GitHub
+domain:github.com
+domain:githubusercontent.com
+domain:githubassets.com
+
+# Microsoft Accounts, Outlook & Hotmail
+domain:outlook.com
+domain:hotmail.com
+domain:live.com
+domain:live.net
+domain:office365.com
+domain:office.com
+domain:office.net
+domain:microsoftonline.com
+domain:msauth.net
+domain:msftauth.net
+
+# LastPass & LastPass Authenticator
+domain:lastpass.com
+domain:lastpass.eu
+domain:lputil.com
+
+# Social Media & Messaging
+domain:x.com
+domain:twitter.com
+domain:twimg.com
+domain:t.co
+domain:reddit.com
+domain:redd.it
+domain:telegram.org
+domain:t.me
+domain:whatsapp.com
+domain:whatsapp.net
+domain:discord.com
+domain:discord.gg
+domain:discordapp.com
+domain:discordapp.net
+
+# --- IP List ---
+# Captures Telegram raw DC IPs directly before geoip:cn
+geoip:telegram
