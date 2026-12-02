@@ -35,6 +35,8 @@ domain:office.net
 domain:microsoftonline.com
 domain:msauth.net
 domain:msftauth.net
+domain:bing.com
+domain:bingapis.com
 
 # LastPass & LastPass Authenticator
 domain:lastpass.com
@@ -50,12 +52,51 @@ domain:reddit.com
 domain:redd.it
 domain:telegram.org
 domain:t.me
+domain:linkedin.com
 domain:whatsapp.com
 domain:whatsapp.net
 domain:discord.com
 domain:discord.gg
 domain:discordapp.com
 domain:discordapp.net
+
+# Cloud Storage
+domain:dropbox.com
+domain:dropboxstatic.com
+domain:dropboxusercontent.com
+domain:box.com
+domain:sync.com
+domain:pcloud.com
+
+# Mytuner Radio
+domain:mytuner-radio.net
+domain:mytuner.mobi
+domain:streamtheworld.com
+
+# SeekingAlpha
+domain:seekingalpha.com
+domain:sail-track.com
+domain:px-cloud.net
+domain:singular.net
+
+# Schwab
+domain:schwab.com
+domain:glance.net
+domain:omtrdc.net
+domain:adobedtm.com
+domain:demdex.net
+
+# DayOne
+domain:dayone.me
+domain:dayoneapp.com
+
+# Jefit
+domain:jefit.com
+
+# Others
+domain:revenuecat.com
+domain:us.sentry.io
+domain:fastly.net
 
 # --- IP List ---
 # Captures Telegram raw DC IPs directly before geoip:cn
