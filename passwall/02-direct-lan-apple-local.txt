@@ -11,5 +11,59 @@ domain:plex.tv
 domain:plex.bz
 domain:plexapp.com
 
+# High-Frequency China Services & Companion CDNs (First-Pass Direct)
+# WeChat / Tencent
+domain:qq.com
+domain:wechat.com
+domain:weixin.com
+domain:wx.qq.com
+domain:qpic.cn
+domain:qlogo.cn
+domain:gtimg.com
+domain:myqcloud.com
+domain:tenpay.com
+
+# Alipay / Taobao / Alibaba
+domain:alipay.com
+domain:alipayobjects.com
+domain:taobao.com
+domain:tmall.com
+domain:alicdn.com
+domain:aliyuncs.com
+domain:mmstat.com
+domain:amap.com
+
+# JD & Pinduoduo
+domain:jd.com
+domain:360buyimg.com
+domain:jdpay.com
+domain:pinduoduo.com
+domain:yangkeduo.com
+domain:pddpic.com
+
+# Douyin / ByteDance & Bilibili
+domain:douyin.com
+domain:douyinvod.com
+domain:douyinpic.com
+domain:byteimg.com
+domain:bytedance.com
+domain:snssdk.com
+domain:bilibili.com
+domain:hdslb.com
+domain:bilivideo.com
+
+# Daily Essentials (Xiaohongshu, Meituan, Didi, Baidu, Weibo, Zhihu)
+domain:xiaohongshu.com
+domain:xhscdn.com
+domain:meituan.com
+domain:dianping.com
+domain:didiglobal.com
+domain:baidu.com
+domain:bdstatic.com
+domain:weibo.com
+domain:sinaimg.cn
+domain:zhihu.com
+domain:zhimg.com
+
 # --- IP List ---
 geoip:private
