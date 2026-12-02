@@ -28,9 +28,12 @@ domain:alipay.com
 domain:alipayobjects.com
 domain:taobao.com
 domain:tmall.com
+domain:alibaba.com
 domain:alicdn.com
 domain:aliyuncs.com
+domain:aliyun.com
 domain:mmstat.com
+domain:autonavi.com
 domain:amap.com
 
 # JD & Pinduoduo
@@ -52,6 +55,16 @@ domain:bilibili.com
 domain:hdslb.com
 domain:bilivideo.com
 
+# Netease
+domain:126.net
+domain:127.net
+domain:163.com
+
+# Airmatters
+domain:air-matters.com
+domain:air-matters.co
+domain:air-matters.io
+
 # Daily Essentials (Xiaohongshu, Meituan, Didi, Baidu, Weibo, Zhihu)
 domain:xiaohongshu.com
 domain:xhscdn.com
@@ -61,9 +74,23 @@ domain:didiglobal.com
 domain:baidu.com
 domain:bdstatic.com
 domain:weibo.com
+domain:weibocdn.com
+domain:sina.com
 domain:sinaimg.cn
 domain:zhihu.com
 domain:zhimg.com
+domain:manmanbuy.com
+domain:eastmoney.com
+domain:eudic.net
+domain:fuwaihospital.org
+
+# Corporates
+domain:cmhk.com
+domain:cm-worklink.com
+domain:cmft.com
+domain:coremail.cn
+domain:sinotrans.com
+domain:tpeaseenergy.com
 
 # --- IP List ---
 geoip:private
