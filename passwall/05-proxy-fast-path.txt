@@ -19,6 +19,13 @@ domain:googlevideo.com
 domain:ytimg.com
 domain:youtu.be
 
+# Google News AMP Cache & Redirects
+domain:ampproject.org
+domain:ampproject.net
+domain:ampproject.com
+domain:g.co
+domain:goo.gl
+
 # GitHub
 geosite:github
 domain:github.com
