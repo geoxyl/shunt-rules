@@ -4,6 +4,10 @@ full:gs-loc-cn.apple.com
 full:captive.apple.com
 domain:push.apple.com
 domain:push-apple.com.akadns.net
+domain:apple.cn
+
+# Tesla China
+domain:tesla.cn
 
 # Plex Media Server
 domain:plex.direct
