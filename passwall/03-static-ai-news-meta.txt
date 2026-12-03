@@ -39,5 +39,13 @@ domain:cdninstagram.com
 domain:threads.net
 domain:meta.com
 
+# Google Voice
+full:voice.google.com
+full:lens.l.google.com
+full:stun.l.google.com
+domain:telephony.goog
+
 # --- IP List ---
 geoip:facebook
+74.125.39.0/24
+74.125.250.129/32
