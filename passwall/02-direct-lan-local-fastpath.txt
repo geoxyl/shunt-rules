@@ -26,6 +26,9 @@ domain:qlogo.cn
 domain:gtimg.com
 domain:myqcloud.com
 domain:tenpay.com
+domain:servicewechat.com
+domain:wechatpay.cn
+domain:weixinbridge.com
 
 # Alipay / Taobao / Alibaba
 domain:alipay.com
