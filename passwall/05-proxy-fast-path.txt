@@ -20,9 +20,16 @@ domain:ytimg.com
 domain:youtu.be
 
 # GitHub
+geosite:github
 domain:github.com
 domain:githubusercontent.com
 domain:githubassets.com
+domain:github.io
+domain:githubapp.com
+domain:github.dev
+domain:ghcr.io
+domain:octocaptcha.com
+domain:blob.core.windows.net
 
 # Microsoft Accounts, Outlook & Hotmail
 domain:outlook.com
