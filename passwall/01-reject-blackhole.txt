@@ -1,4 +1,0 @@
-# --- Domain List ---
-domain:app-analytics-services.com
-domain:app-analytics-services-att.com
-domain:vaicore.site
