@@ -108,9 +108,9 @@ domain:dayoneapp.com
 domain:jefit.com
 
 # Others
+domain:ultramobile.com
 domain:revenuecat.com
 domain:us.sentry.io
-domain:fastly.net
 
 # --- IP List ---
 # Captures Telegram raw DC IPs directly before geoip:cn
