@@ -91,13 +91,5 @@ domain:eastmoney.com
 domain:eudic.net
 domain:fuwaihospital.org
 
-# Corporates
-domain:cmhk.com
-domain:cm-worklink.com
-domain:cmft.com
-domain:coremail.cn
-domain:sinotrans.com
-domain:tpeaseenergy.com
-
 # --- IP List ---
 geoip:private
